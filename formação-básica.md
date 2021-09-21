@@ -1,5 +1,3 @@
-# Formação básica para desenvolvedores
-
 # Introdução
 
 [assita ao vídeo](https://www.youtube.com/watch?v=l_178OxSuoM)
