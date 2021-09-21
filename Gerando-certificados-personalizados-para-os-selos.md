@@ -89,8 +89,8 @@ crie os seguintes arquivos para completar o template do certificado:
 
 - `assets/img/meu-certificado--bg.jpg`
 - `assets/img/meu-certificado--preview.png`
-- `assets/css/meu-certificado--styles.css
-````CSS
+- `assets/css/meu-certificado--styles.css`
+```CSS
   #certificate--meu-certificado {
       width: 1250px;
       background-size: contain;
