@@ -1346,7 +1346,9 @@ As opções do select são obtidas do registro do metadado.
    box-title="Acessibilidade física:">
 </editable-multiselect>
 
-```# Plugins
+```
+
+# Plugins
 
 [assita ao vídeo](https://www.youtube.com/watch?v=mhXV4KcLoRE)
 
